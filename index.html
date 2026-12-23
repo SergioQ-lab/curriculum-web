@@ -95,7 +95,7 @@
       <article>
         <h2>Más proyectos</h2>
         <h3>Osciloscopio digital en FPGA</h3>
-        <p class="meta">Trabajo de Fin de Grado, VHDL</p>
+        <p class="meta">Trabajo de Fin de Grado: 2 canales, VHDL</p>
         <h3>Control PID de temperatura</h3>
         <p class="meta">STM32, C++</p>
         <h3>Placa STM32 con USB&#8209;C</h3>
@@ -170,11 +170,24 @@
   <article class="project">
     <header>
       <h2>Osciloscopio digital basado en FPGA</h2>
-      <p class="meta">Trabajo de Fin de Grado finalizado, Universidad de Jaén. VHDL.</p>
+      <p class="meta">2026. Trabajo de Fin de Grado, Universidad de Jaén. VHDL, Quartus. Placa Terasic DE10&#8209;Lite.</p>
+      <p><a href="https://github.com/SergioQ-lab/TFG-Osciloscopio-FPGA">Código en GitHub</a></p>
+      <p><a href="https://github.com/SergioQ-lab/TFG-Osciloscopio-FPGA/blob/main/docs/TFG_SERGIO_QUESADA_MORENO.pdf">Leer la memoria (PDF)</a></p>
     </header>
     <div>
-      <p>Instrumento de medida implementado en lógica programable, dividido en tres módulos:</p>
-      <ol class="chain"><li>Adquisición de datos</li><li>Acondicionamiento de la señal</li><li>Visualización en VGA</li></ol>
+      <p>Osciloscopio de dos canales que digitaliza las señales con el ADC de la propia FPGA y las dibuja en un monitor VGA. Todo el procesado está hecho en hardware, sin microprocesador.</p>
+      <ol class="chain"><li>ADC de dos canales</li><li>Trigger y memoria</li><li>Imagen VGA</li></ol>
+      <div class="pcb osc">
+        <img src="assets/osciloscopio.jpg" loading="lazy" width="900" height="1200" alt="El osciloscopio en funcionamiento: el monitor muestra una curva de carga y descarga junto a la placa DE10-Lite, el teclado matricial y el circuito de prueba">
+        <ul>
+          <li><b>Muestreo:</b> 1 MSPS repartido entre los dos canales, unos 500 kSPS por canal.</li>
+          <li><b>Entrada:</b> de 0 a 5 V.</li>
+          <li><b>Bases de tiempo:</b> 12, de 250 µs/div a 1 s/div.</li>
+          <li><b>Trigger:</b> automático o normal, por flanco de subida o bajada, en cualquier canal y con nivel ajustable.</li>
+          <li><b>Medida:</b> cursores de tiempo y tensión, con lecturas en pantalla y en los displays de 7 segmentos.</li>
+          <li><b>Control:</b> teclado matricial, joystick e interruptores.</li>
+        </ul>
+      </div>
     </div>
   </article>
 
@@ -283,7 +296,7 @@
     </header>
     <div>
       <p><b>Matrícula de Honor en Sistemas Digitales.</b></p>
-      <p>Trabajo de Fin de Grado: osciloscopio digital basado en FPGA. <a href="#proyectos">Ver proyecto</a></p>
+      <p>Trabajo de Fin de Grado: osciloscopio digital de dos canales basado en FPGA. <a href="#proyectos">Ver proyecto</a></p>
     </div>
   </article>
   <article class="project">

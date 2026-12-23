@@ -119,6 +119,8 @@ table{border-collapse:collapse;width:100%}
 .videos figcaption{margin-top:8px;color:var(--soft)}
 .pcb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px 32px;align-items:start}
 
+.osc{margin-top:24px}.osc ul{margin-top:0}
+
 .pipe{background:var(--zone);padding:clamp(14px,2vw,26px)}
 .pipe figcaption{margin-bottom:14px}
 #pipe{table-layout:fixed;min-width:680px;border-collapse:separate;border-spacing:3px}
