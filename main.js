@@ -2,6 +2,9 @@
 const views = [...document.querySelectorAll('.view')];
 const links = [...document.querySelectorAll('.top nav a')];
 const baseTitle = document.title;
+const langLink = document.querySelector('.lang a');
+const langPage = langLink.getAttribute('href');
+const en = document.documentElement.lang === 'en';
 
 function show(moveFocus) {
   const id = location.hash.slice(1);
@@ -13,6 +16,7 @@ function show(moveFocus) {
     else a.removeAttribute('aria-current');
   });
   document.title = view === views[0] ? baseTitle : `${view.dataset.title} | Sergio Quesada`;
+  langLink.href = `${langPage}#${view.dataset.alt}`; // el otro idioma se abre en la misma pestaña
   if (moveFocus) document.getElementById('contenido').focus({ preventScroll: true });
   scrollTo(0, 0);
 }
@@ -30,7 +34,17 @@ const program = [
   { asm: 'sub x8, x6, x9', start: 3, stages: ['IF', 'IF*', 'ID', 'EX', 'MEM', 'WB'] },
   { asm: 'sw  x8, 0(x11)', start: 5, stages: ['IF', 'ID', 'EX', 'MEM', 'WB'] },
 ];
-const notes = [
+const notes = en ? [
+  'The lw instruction enters the pipeline.',
+  'lw is decoded while add enters.',
+  'add needs x5, but lw is still computing its address: the hazard unit detects the conflict.',
+  'One-cycle stall: add stays in ID and sub in IF. lw accesses memory.',
+  'x5 is now available: it is forwarded from MEM/WB to EX without waiting for the register file.',
+  'x6 is forwarded from EX/MEM so sub does not have to wait.',
+  'x8 is forwarded from EX/MEM: it is the value sw will store.',
+  'sw writes x8 to memory and sub completes its write to the register file.',
+  'Four instructions in 9 cycles: 8 plus the stall.',
+] : [
   'La instrucción lw entra en el pipeline.',
   'lw se decodifica mientras entra add.',
   'add necesita x5, pero lw todavía está calculando la dirección: la unidad de riesgos detecta el conflicto.',
@@ -44,6 +58,7 @@ const notes = [
 const table = document.getElementById('pipe');
 const prev = document.getElementById('prev');
 const next = document.getElementById('next');
+const label = en ? { cycle: 'Cycle', stall: 'stall' } : { cycle: 'Ciclo', stall: 'espera' };
 let cycle = 5;
 
 function draw() {
@@ -54,12 +69,12 @@ function draw() {
       const s = stages[c - start];
       if (!s) return '<td></td>';
       const stalled = s.endsWith('*');
-      return `<td class="${stalled ? 'w' : 's'}${c > cycle ? ' f' : ''}">${stalled ? 'espera' : s}</td>`;
+      return `<td class="${stalled ? 'w' : 's'}${c > cycle ? ' f' : ''}">${stalled ? label.stall : s}</td>`;
     }).join('');
     return `<tr><th scope="row"><code>${asm}</code></th>${cells}</tr>`;
   }).join('');
-  table.innerHTML = `<thead><tr><th scope="col">Ciclo</th>${head}</tr></thead><tbody>${rows}</tbody>`;
-  document.getElementById('pipe-note').textContent = `Ciclo ${cycle}. ${notes[cycle - 1]}`;
+  table.innerHTML = `<thead><tr><th scope="col">${label.cycle}</th>${head}</tr></thead><tbody>${rows}</tbody>`;
+  document.getElementById('pipe-note').textContent = `${label.cycle} ${cycle}. ${notes[cycle - 1]}`;
   prev.disabled = cycle === 1;
   next.disabled = cycle === notes.length;
 }
