@@ -32,7 +32,7 @@
     <div class="hero-text">
       <h1>Sergio Quesada</h1>
       <p class="role">Ingeniero electrónico industrial</p>
-      <p class="lead">Diseño sistemas digitales en FPGA y firmware de bajo nivel. He creado desde cero una CPU RISC-V de 32 bits en VHDL, y ahora curso el Máster en Ingeniería de Sistemas Electrónicos de la UPV.</p>
+      <p class="lead">Diseño sistemas digitales en FPGA y firmware de bajo nivel. He diseñado una CPU RISC-V de 32 bits en VHDL, y ahora curso el Máster en Ingeniería de Sistemas Electrónicos de la UPV.</p>
       <p class="actions">
         <a class="btn" href="mailto:sergioquesadamoreno@gmail.com">sergioquesadamoreno@gmail.com</a>
         <a class="btn ghost" href="https://github.com/SergioQ-lab">github.com/SergioQ-lab</a>
@@ -118,13 +118,14 @@
       <p><a href="https://github.com/SergioQ-lab/CPU-DE10lite">Código en GitHub</a></p>
     </header>
     <div>
-      <p>Procesador diseñado desde cero, junto con el sistema que lo rodea: memoria, vídeo, periféricos y el firmware que se ejecuta encima.</p>
+      <p>Procesador de diseño propio, junto con el sistema que lo rodea: memoria, vídeo, periféricos y el firmware que se ejecuta encima.</p>
       <ul>
         <li><b>Riesgos de datos:</b> adelantamiento desde EX/MEM y MEM/WB, y una sola burbuja en los casos de carga y uso.</li>
         <li><b>Saltos:</b> predicción estática de no tomado, con vaciado de IF e ID si falla.</li>
         <li><b>Multiplicación y división:</b> multiplicador de 33 × 33 en bloques DSP (2 ciclos) y divisor iterativo con restauración (unos 34 ciclos).</li>
         <li><b>Búfer de instrucciones:</b> evita perder instrucciones cuando el pipeline se detiene, ya que la BRAM responde con un ciclo de latencia.</li>
         <li><b>Firmware:</b> Snake en C que usa la VGA, el joystick, el temporizador de 50 MHz y los displays de 7 segmentos.</li>
+        <li><b>Uso de IA:</b> el diseño inicial de la CPU es mío. El puente MMIO y la depuración los hice con ayuda de Claude.</li>
       </ul>
     </div>
 
@@ -301,10 +302,10 @@
   </article>
   <article class="project">
     <header>
-      <h2>Curso de ensamblador x86</h2>
-      <p class="meta">Verano de 2025</p>
+      <h2>Lenguaje Ensamblador x86 Desde Cero</h2>
+      <p class="meta">Udemy, 13 horas<br>Agosto de 2025</p>
     </header>
-    <div><p>Formación complementaria en programación de bajo nivel.</p></div>
+    <div><p>Curso de programación de bajo nivel impartido por Lucas Bazilio. <a href="https://www.udemy.com/certificate/UC-f1163240-b1f1-4a2f-a003-bf6f5b7428f4/">Ver certificado</a></p></div>
   </article>
   <article class="project">
     <header>
