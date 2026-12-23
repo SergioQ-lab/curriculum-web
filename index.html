@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergio Quesada | Ingeniero electrónico industrial</title>
+<meta name="description" content="Currículum de Sergio Quesada, ingeniero electrónico industrial: diseño digital en FPGA, RISC-V, VHDL y firmware de bajo nivel.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <a class="brand" href="#inicio">Sergio Quesada</a>
+  <nav aria-label="Secciones">
+    <a href="#inicio">Inicio</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#formacion">Formación</a>
+    <a href="#habilidades">Habilidades</a>
+    <a href="#disponibilidad">Disponibilidad</a>
+  </nav>
+</header>
+
+<main id="contenido" tabindex="-1">
+
+<!-- ================= INICIO ================= -->
+<section class="view" id="inicio" data-title="Inicio">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Sergio Quesada</h1>
+      <p class="role">Ingeniero electrónico industrial</p>
+      <p class="lead">Diseño sistemas digitales en FPGA y firmware de bajo nivel. He creado desde cero una CPU RISC-V de 32 bits en VHDL, y ahora curso el Máster en Ingeniería de Sistemas Electrónicos de la UPV.</p>
+      <p class="actions">
+        <a class="btn" href="mailto:sergioquesadamoreno@gmail.com">sergioquesadamoreno@gmail.com</a>
+        <a class="btn ghost" href="https://github.com/SergioQ-lab">github.com/SergioQ-lab</a>
+      </p>
+    </div>
+    <img src="assets/sergio-quesada.jpg" width="464" height="580" alt="Retrato de Sergio Quesada con la beca de la Escuela Politécnica Superior de Jaén">
+  </div>
+
+  <dl class="facts">
+    <div><dt>Actualmente</dt><dd>Máster MUISE, Universitat Politècnica de València</dd></div>
+    <div><dt>Especialidad</dt><dd>Diseño digital en FPGA y firmware</dd></div>
+    <div><dt>Reconocimiento</dt><dd>Matrícula de Honor en Sistemas Digitales</dd></div>
+    <div><dt>Inglés</dt><dd>B2 Cambridge</dd></div>
+    <div><dt>Disponibilidad</dt><dd><a href="#disponibilidad">Prácticas desde febrero de 2027</a></dd></div>
+  </dl>
+
+  <div class="glance">
+    <article class="feature">
+      <h2>CPU RISC-V de 32 bits y su SoC</h2>
+      <p>Núcleo RV32IM segmentado en 5 etapas, escrito en VHDL para una FPGA Intel MAX 10. Ejecuta un Snake en C, sin sistema operativo y con salida VGA.</p>
+      <div class="soc" role="img" aria-label="Diagrama de bloques: la CPU RV32IM de cinco etapas se conecta por un bus a la memoria BRAM de 64 KiB, al framebuffer VGA de 320 por 240 y al puente MMIO, que controla LED e interruptores, displays de 7 segmentos, UART y joystick.">
+        <div class="cpu"><b>CPU RV32IM</b><div class="stages"><span>IF</span><span>ID</span><span>EX</span><span>MEM</span><span>WB</span></div></div>
+        <div class="bus">Bus de instrucciones y datos</div>
+        <div class="blocks">
+          <div><b>BRAM</b>64 KiB</div>
+          <div><b>VGA</b>320 × 240</div>
+          <div><b>MMIO</b>Periféricos</div>
+        </div>
+        <div class="periph"><span>LED e interruptores</span><span>7 segmentos</span><span>UART</span><span>Joystick</span></div>
+      </div>
+      <p><a href="#proyectos">Ver cómo funciona por dentro</a></p>
+    </article>
+
+    <div class="stack">
+      <article>
+        <h2>Experiencia</h2>
+        <h3>Técnico de sistemas en prácticas</h3>
+        <p class="meta">SGI Alarmas, abril a junio de 2026</p>
+        <p>Automatización en Python, despliegue con Docker y mantenimiento remoto de sistemas de alarma.</p>
+        <p><a href="#experiencia">Ver detalle</a></p>
+      </article>
+      <article>
+        <h2>Formación</h2>
+        <h3>Máster en Ingeniería de Sistemas Electrónicos</h3>
+        <p class="meta">Universitat Politècnica de València, en curso</p>
+        <h3>Grado en Ingeniería Electrónica Industrial</h3>
+        <p class="meta">Universidad de Jaén, finalizado</p>
+        <p><a href="#formacion">Ver detalle</a></p>
+      </article>
+      <article>
+        <h2>Herramientas</h2>
+        <dl class="tools">
+          <dt>FPGA</dt><dd>VHDL, SystemVerilog, Quartus</dd>
+          <dt>Electrónica</dt><dd>STM32, KiCad, OrCAD PSpice</dd>
+          <dt>Código</dt><dd>C, C++, ensamblador, Python, Bash</dd>
+          <dt>Sistemas</dt><dd>Linux, Git, Docker</dd>
+        </dl>
+        <p><a href="#habilidades">Ver detalle</a></p>
+      </article>
+      <article>
+        <h2>Más proyectos</h2>
+        <h3>Osciloscopio digital en FPGA</h3>
+        <p class="meta">Trabajo de Fin de Grado, VHDL</p>
+        <h3>Control PID de temperatura</h3>
+        <p class="meta">STM32, C++</p>
+        <h3>Placa STM32 con USB&#8209;C</h3>
+        <p class="meta">PCB de 4 capas, KiCad</p>
+        <p><a href="#proyectos">Ver detalle</a></p>
+      </article>
+    </div>
+  </div>
+  <p class="print-row"><button type="button" id="imprimir">Imprimir o guardar en PDF</button></p>
+</section>
+
+<!-- ================= PROYECTOS ================= -->
+<section class="view" id="proyectos" data-title="Proyectos">
+  <h1>Proyectos</h1>
+
+  <article class="project">
+    <header>
+      <h2>CPU RISC-V de 32 bits</h2>
+      <p class="meta">2026. VHDL, C, Python, Quartus. Placa Terasic DE10-Lite. Licencia MIT.</p>
+      <p><a href="https://github.com/SergioQ-lab/CPU-DE10lite">Código en GitHub</a></p>
+    </header>
+    <div>
+      <p>Procesador diseñado desde cero, junto con el sistema que lo rodea: memoria, vídeo, periféricos y el firmware que se ejecuta encima.</p>
+      <ul>
+        <li><b>Riesgos de datos:</b> adelantamiento desde EX/MEM y MEM/WB, y una sola burbuja en los casos de carga y uso.</li>
+        <li><b>Saltos:</b> predicción estática de no tomado, con vaciado de IF e ID si falla.</li>
+        <li><b>Multiplicación y división:</b> multiplicador de 33 × 33 en bloques DSP (2 ciclos) y divisor iterativo con restauración (unos 34 ciclos).</li>
+        <li><b>Búfer de instrucciones:</b> evita perder instrucciones cuando el pipeline se detiene, ya que la BRAM responde con un ciclo de latencia.</li>
+        <li><b>Firmware:</b> Snake en C que usa la VGA, el joystick, el temporizador de 50 MHz y los displays de 7 segmentos.</li>
+      </ul>
+    </div>
+
+    <figure class="pipe">
+      <figcaption><b>El pipeline, ciclo a ciclo.</b> <span>La carga <code>lw</code> obliga a esperar un ciclo; el resto de dependencias se resuelve por adelantamiento.</span></figcaption>
+      <div class="scroll" tabindex="0" role="region" aria-label="Diagrama temporal del pipeline"><table id="pipe"></table></div>
+      <div class="pipe-ctl">
+        <button type="button" id="prev">Ciclo anterior</button>
+        <button type="button" id="next">Ciclo siguiente</button>
+        <p id="pipe-note" aria-live="polite"></p>
+      </div>
+    </figure>
+
+    <div>
+      <h3>En funcionamiento</h3>
+      <p>Dos demos gráficas ejecutándose en la CPU, grabadas directamente de la placa y el monitor VGA.</p>
+      <p class="meta">Vídeos sin sonido.</p>
+    </div>
+    <div class="videos">
+      <figure>
+        <video controls muted loop playsinline preload="none" poster="assets/video/cpu-naves-3d.jpg" width="640" height="960" src="assets/video/cpu-naves-3d.mp4" aria-label="Vídeo del juego de naves en 3D en un monitor VGA conectado a la placa"></video>
+        <figcaption>Juego de naves en 3D con gráficos de líneas. 18&nbsp;s</figcaption>
+      </figure>
+      <figure>
+        <video controls muted loop playsinline preload="none" poster="assets/video/cpu-laberinto.jpg" width="478" height="716" src="assets/video/cpu-laberinto.mp4" aria-label="Vídeo del laberinto en primera persona controlado con el joystick"></video>
+        <figcaption>Laberinto en primera persona con minimapa, controlado con el joystick. 15&nbsp;s</figcaption>
+      </figure>
+    </div>
+
+    <div class="wide">
+      <h3>Mapa de memoria</h3>
+      <div class="scroll"><table class="mem">
+        <thead><tr><th>Dirección base</th><th>Tamaño</th><th>Función</th></tr></thead>
+        <tbody>
+          <tr><td><code>0x0000_0000</code></td><td>64 KiB</td><td>RAM principal: código, datos y pila</td></tr>
+          <tr><td><code>0x1000_0000</code></td><td>75 KiB</td><td>Framebuffer VGA, 4 bits por píxel</td></tr>
+          <tr><td><code>0xF000_0000</code></td><td>256 B</td><td>Periféricos MMIO</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h2>Osciloscopio digital basado en FPGA</h2>
+      <p class="meta">Trabajo de Fin de Grado finalizado, Universidad de Jaén. VHDL.</p>
+    </header>
+    <div>
+      <p>Instrumento de medida implementado en lógica programable, dividido en tres módulos:</p>
+      <ol class="chain"><li>Adquisición de datos</li><li>Acondicionamiento de la señal</li><li>Visualización en VGA</li></ol>
+    </div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h2>Control PID de temperatura con STM32</h2>
+      <p class="meta">Diciembre de 2025 a enero de 2026. C++, PlatformIO. Placa Nucleo-F103RB. Proyecto final de asignatura, Universidad de Jaén.</p>
+      <p><a href="https://github.com/SergioQ-lab/Temperature-PID-Controller">Código en GitHub</a></p>
+    </header>
+    <div>
+      <p>Firmware que mantiene una planta térmica a la temperatura elegida, midiendo con una NTC y actuando por PWM.</p>
+      <ul>
+        <li><b>Identificación:</b> medí la respuesta al escalón de la planta, de 21 a 69 ℃, para obtener su modelo.</li>
+        <li><b>Ajuste:</b> partí de Ziegler-Nichols y suavicé las ganancias para reducir la sobreoscilación.</li>
+        <li><b>Control:</b> PID cada 100 ms, con protección frente a la saturación del término integral.</li>
+        <li><b>Comunicación:</b> puerto serie con una aplicación de escritorio que muestra la gráfica y cambia los parámetros en marcha.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h2>Placa de desarrollo STM32 con USB&#8209;C</h2>
+      <p class="meta">Abril de 2026. KiCad. Diseño completo, sin fabricar todavía.</p>
+      <p><a href="https://github.com/SergioQ-lab/stm32-usbc-pcb">Archivos en GitHub</a></p>
+    </header>
+    <div class="pcb">
+      <img src="assets/placa-stm32.png" loading="lazy" width="1400" height="988" alt="Cara superior de la placa, con el microcontrolador en el centro, el conector USB-C a la derecha y los conectores de I2C, USART, SWD, SPI y ADC en los bordes">
+      <div>
+        <p>PCB de 4 capas y 51 × 36 mm para un STM32F103C8T6, con planos internos de masa y alimentación.</p>
+        <ul>
+          <li><b>USB&#8209;C</b> con protección frente a descargas electrostáticas.</li>
+          <li><b>Alimentación</b> de 3,3 V regulada desde el USB.</li>
+          <li><b>Conectores</b> SWD, I2C, SPI, ADC y tres USART.</li>
+          <li><b>Fabricación:</b> gerbers, lista de materiales y posiciones de montaje.</li>
+        </ul>
+      </div>
+    </div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h2>Control de luces con máquinas de estados</h2>
+      <p class="meta">Noviembre de 2026. SystemVerilog, Quartus. Trabajo en pareja del MUISE.</p>
+      <p><a href="https://github.com/SergioQ-lab/Tarea3_FSM">Código en GitHub</a></p>
+    </header>
+    <div><p>Juego de luces para FPGA con velocidad regulable mediante pulsadores. Una máquina de Mealy detecta los flancos y ajusta un divisor de frecuencia variable. Incluye bancos de prueba.</p></div>
+  </article>
+
+  <article class="project">
+    <header>
+      <h2>Domótica con Raspberry Pi</h2>
+      <p class="meta">2023. Home Assistant.</p>
+    </header>
+    <div><p>Instalación doméstica con Home Assistant, sensores de temperatura y humedad, y un display para consultar los datos.</p></div>
+  </article>
+
+  <article class="project">
+    <header><h2>Otros repositorios</h2></header>
+    <div>
+      <ul>
+        <li><a href="https://github.com/SergioQ-lab/Arduino-Assembly">Arduino-Assembly</a>: cuatro prácticas en ensamblador para el ATmega328P.</li>
+        <li><a href="https://github.com/SergioQ-lab/Deteccion_de_caras">Deteccion_de_caras</a>: detección de rostros en imágenes con Python y un clasificador Haar.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<!-- ================= EXPERIENCIA ================= -->
+<section class="view" id="experiencia" data-title="Experiencia">
+  <h1>Experiencia</h1>
+  <article class="project">
+    <header>
+      <h2>Técnico de sistemas en prácticas</h2>
+      <p class="meta">SGI Alarmas<br>20 de abril a 1 de junio de 2026</p>
+    </header>
+    <div>
+      <h3>Automatización de datos</h3>
+      <p>Desarrollo de scripts en Python que procesan los datos de lectores de matrículas y los envían automáticamente por correo electrónico.</p>
+      <h3>Monitorización de CCTV</h3>
+      <p>Despliegue con Docker de un sistema que vigila la disponibilidad de las cámaras de videovigilancia.</p>
+      <h3>Sistemas de alarma</h3>
+      <p>Configuración y mantenimiento en remoto.</p>
+      <p class="meta">Tecnologías: Python, Docker</p>
+    </div>
+  </article>
+</section>
+
+<!-- ================= FORMACIÓN ================= -->
+<section class="view" id="formacion" data-title="Formación">
+  <h1>Formación</h1>
+  <article class="project">
+    <header>
+      <h2>Máster Universitario en Ingeniería de Sistemas Electrónicos (MUISE)</h2>
+      <p class="meta">Universitat Politècnica de València<br>En curso, 2026-2027</p>
+    </header>
+    <div>
+      <p>Máster oficial de 90 ECTS centrado en el diseño de sistemas electrónicos.</p>
+      <p>En Sistemas Digitales Programables trabajo con SystemVerilog, máquinas de estados y verificación con bancos de prueba. <a href="https://github.com/SergioQ-lab/Tarea3_FSM">Ver un ejemplo</a></p>
+    </div>
+  </article>
+  <article class="project">
+    <header>
+      <h2>Grado en Ingeniería Electrónica Industrial</h2>
+      <p class="meta">Universidad de Jaén<br>Finalizado</p>
+    </header>
+    <div>
+      <p><b>Matrícula de Honor en Sistemas Digitales.</b></p>
+      <p>Trabajo de Fin de Grado: osciloscopio digital basado en FPGA. <a href="#proyectos">Ver proyecto</a></p>
+    </div>
+  </article>
+  <article class="project">
+    <header>
+      <h2>Bachillerato Tecnológico</h2>
+      <p class="meta">Colegio Cristo Rey, 2021</p>
+    </header>
+    <div></div>
+  </article>
+  <article class="project">
+    <header><h2>Idiomas</h2></header>
+    <div><p>Inglés, nivel B2 certificado por Cambridge.</p></div>
+  </article>
+</section>
+
+<!-- ================= HABILIDADES ================= -->
+<section class="view" id="habilidades" data-title="Habilidades">
+  <h1>Habilidades</h1>
+  <p class="intro">Las herramientas que manejo y para qué las he usado.</p>
+  <div class="skills">
+    <article>
+      <h2>Diseño digital</h2>
+      <dl>
+        <dt>VHDL</dt><dd>CPU RISC-V y osciloscopio del TFG</dd>
+        <dt>SystemVerilog</dt><dd>Máquinas de estados en el máster</dd>
+        <dt>RISC&#8209;V</dt><dd>Núcleo RV32IM segmentado</dd>
+        <dt>Intel Quartus</dt><dd>Síntesis para la placa DE10-Lite</dd>
+      </dl>
+    </article>
+    <article>
+      <h2>Programación</h2>
+      <dl>
+        <dt>C y C++</dt><dd>Firmware para la CPU propia (C) y para STM32 (C++)</dd>
+        <dt>Ensamblador</dt><dd>RISC-V, MIPS y ATmega328P</dd>
+        <dt>Python</dt><dd>Automatización en SGI Alarmas</dd>
+        <dt>Bash</dt><dd>Scripting en Linux</dd>
+      </dl>
+    </article>
+    <article>
+      <h2>Electrónica</h2>
+      <dl>
+        <dt>STM32</dt><dd>Control PID de temperatura con PlatformIO</dd>
+        <dt>KiCad</dt><dd>PCB de 4 capas con STM32 y USB&#8209;C</dd>
+        <dt>OrCAD PSpice</dt><dd>Simulación de circuitos</dd>
+      </dl>
+    </article>
+    <article>
+      <h2>Sistemas</h2>
+      <dl>
+        <dt>Linux</dt><dd>Arch Linux como entorno de trabajo</dd>
+        <dt>Docker</dt><dd>Monitorización de CCTV en SGI Alarmas</dd>
+        <dt>Git</dt><dd>Proyectos publicados en GitHub</dd>
+      </dl>
+    </article>
+  </div>
+  <p>También tengo permiso de conducir B.</p>
+</section>
+<!-- ================= DISPONIBILIDAD ================= -->
+<section class="view" id="disponibilidad" data-title="Disponibilidad">
+  <h1>Disponibilidad</h1>
+  <p class="intro">Puedo hacer prácticas en empresa desde febrero de 2027, compatibles con el máster. A partir del 24 de mayo, a jornada completa.</p>
+  <div class="scroll"><table class="avail">
+      <thead><tr><th scope="col">Periodo (2027)</th><th scope="col">Lunes</th><th scope="col">Martes</th><th scope="col">Miércoles</th><th scope="col">Jueves</th><th scope="col">Viernes</th><th scope="col">Horas por semana</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Febrero al 17 de marzo</th><td class="no"><span aria-label="No disponible">–</span></td><td class="half" data-d="Martes">Mañana</td><td class="half" data-d="Miércoles">Mañana</td><td class="half" data-d="Jueves">Tarde</td><td class="half" data-d="Viernes">Mañana</td><td class="h">16-20 h</td></tr>
+        <tr><th scope="row">18 de marzo al 5 de abril</th><td class="no"><span aria-label="No disponible">–</span></td><td class="half" data-d="Martes">Mañana</td><td class="half" data-d="Miércoles">Mañana</td><td class="full" data-d="Jueves">Todo el día</td><td class="half" data-d="Viernes">Mañana</td><td class="h">unas 23 h</td></tr>
+        <tr><th scope="row">6 al 20 de abril</th><td class="no"><span aria-label="No disponible">–</span></td><td class="no"><span aria-label="No disponible">–</span></td><td class="half" data-d="Miércoles">Mañana</td><td class="full" data-d="Jueves">Todo el día</td><td class="half" data-d="Viernes">Mañana</td><td class="h">unas 18 h</td></tr>
+        <tr><th scope="row">21 de abril al 23 de mayo</th><td class="no"><span aria-label="No disponible">–</span></td><td class="no"><span aria-label="No disponible">–</span></td><td class="full" data-d="Miércoles">Todo el día</td><td class="full" data-d="Jueves">Todo el día</td><td class="half" data-d="Viernes">Mañana</td><td class="h">unas 21 h</td></tr>
+        <tr><th scope="row">Desde el 24 de mayo</th><td class="full" data-d="Lunes">Todo el día</td><td class="full" data-d="Martes">Todo el día</td><td class="full" data-d="Miércoles">Todo el día</td><td class="full" data-d="Jueves">Todo el día</td><td class="full" data-d="Viernes">Todo el día</td><td class="h">Jornada completa</td></tr>
+      </tbody>
+  </table></div>
+  <p class="meta note">Horas aproximadas, con mañanas de 9:00 a 14:00. Las fechas de examen pueden requerir algún ajuste.</p>
+  <p class="note"><a href="mailto:sergioquesadamoreno@gmail.com?subject=Pr%C3%A1cticas%20en%20empresa">Escríbeme para concretar el horario</a></p>
+</section>
+</main>
+
+<footer>
+  <p>Sergio Quesada</p>
+  <p><a href="mailto:sergioquesadamoreno@gmail.com">sergioquesadamoreno@gmail.com</a></p>
+  <p><a href="https://github.com/SergioQ-lab">github.com/SergioQ-lab</a></p>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
